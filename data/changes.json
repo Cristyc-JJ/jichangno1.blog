@@ -1,0 +1,17 @@
+[
+  {
+    "date": "2026-12-18",
+    "type": "initial-build",
+    "summary": "完成 12 家品牌数据库建档、WebP Logo 本地化、69 页静态站构建与 SEO/Schema 审计",
+    "affectedUrls": [
+      "/",
+      "/brands/*",
+      "/ranking/",
+      "/choose/",
+      "/compare/",
+      "/tools/",
+      "/year/2026/",
+      "/year/2027/"
+    ]
+  }
+]

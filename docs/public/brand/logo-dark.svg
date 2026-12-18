@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="40" viewBox="0 0 180 40" fill="none">
+  <path d="M4 14L20 4H29L18.5 34H8.5L15 16.5L1 24L4 14Z" fill="#A992FA"/>
+  <path d="M20.5 34L26 18H31L25.5 34H20.5Z" fill="#E3FA93"/>
+  <text x="40" y="28" fill="#F8F9FD" font-family="system-ui, -apple-system, 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="22" font-weight="900" letter-spacing="-0.8">机场<tspan fill="#E3FA93">No.1</tspan></text>
+</svg>

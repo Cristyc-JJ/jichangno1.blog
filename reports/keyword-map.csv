@@ -1,0 +1,25 @@
+keyword,search_intent,primary_url,secondary_keywords,content_gap,priority,status
+机场推荐,商业导购/总览入口,https://jichangno1.blog/,"机场推荐榜,好用机场推荐",首页需补充排名依据与核心FAQ,P0,active
+机场排行榜,同口径参数对比,https://jichangno1.blog/ranking/,"机场排名,12家机场对比",已具备排序与2-4家对比,P0,active
+机场怎么选,按条件筛选决策,https://jichangno1.blog/choose/,"机场选择指南,稳定机场推荐,高速机场推荐",已具备三步筛选器+6篇指南,P0,active
+机场推荐2026,年度套餐回顾,https://jichangno1.blog/year/2026/,"2026机场推荐,2026便宜机场",已区分常规档与短期活动,P0,active
+机场推荐2027,跨年续费前瞻,https://jichangno1.blog/year/2027/,"2027机场推荐,跨年续费",已聚焦续费与重置日历,P0,active
+机场对比,多品牌套餐并排比对,https://jichangno1.blog/compare/,"机场套餐对比,便宜机场推荐,性价比机场",已提供同价不同流量/同流量不同周期算例,P1,active
+机场流量计算,成本与倍率核算,https://jichangno1.blog/tools/,"机场倍率说明,机场流量计算器",已提供纯本地计算器,P1,active
+边缘节点,主推品牌深度检索,https://jichangno1.blog/brands/edgenova/,"边缘节点怎么样,边缘节点套餐,EdgeNova",已达6800+字符旗舰档案,P0,active
+极连云,品牌深度检索,https://jichangno1.blog/brands/jilianyun/,"极连云怎么样,极连云套餐,极连云价格",待扩写至5000+字,P1,active
+光年梯,品牌深度检索,https://jichangno1.blog/brands/guangnianti/,"光年梯怎么样,光年梯价格",待扩写至5000+字,P1,active
+速界,品牌深度检索,https://jichangno1.blog/brands/speedworld/,"速界怎么样,速界年付,SpeedWorld",待扩写至5000+字,P1,active
+快狸,品牌深度检索,https://jichangno1.blog/brands/kuaili/,"快狸怎么样,快狸客户端",待扩写至5000+字,P1,active
+可信云,品牌深度检索,https://jichangno1.blog/brands/kexinyun/,"可信云怎么样,Kosing Cloud",待扩写至5000+字,P1,active
+云界线,品牌深度检索,https://jichangno1.blog/brands/yunjiexian/,"云界线怎么样,云界线优惠",待扩写至5000+字,P1,active
+大佬云,品牌深度检索,https://jichangno1.blog/brands/dalaoyun/,"大佬云怎么样,大佬云多设备",待扩写至5000+字,P1,active
+环球梯,品牌深度检索,https://jichangno1.blog/brands/huanqiuti/,"环球梯怎么样,环球梯地区",待扩写至5000+字,P1,active
+闪电鼠,品牌深度检索,https://jichangno1.blog/brands/shandianshu/,"闪电鼠怎么样,闪电鼠双入口",待扩写至5000+字,P1,active
+榴莲云,品牌深度检索,https://jichangno1.blog/brands/liulianyun/,"榴莲云怎么样,榴莲云线路",待扩写至5000+字,P1,active
+神行加速,品牌深度检索,https://jichangno1.blog/brands/shenxing/,"神行加速怎么样,神行加速年付",待扩写至5000+字,P1,active
+机场科普,新手入门与计费规则,https://jichangno1.blog/guides/,"机场月付和年付哪个划算,机场倍率是什么意思,新手机场推荐",已覆盖6篇科普,P1,active
+IPLC和IEPL区别,线路与协议知识,https://jichangno1.blog/wiki/,"IPLC机场推荐,IEPL机场推荐,机场节点数量越多越好吗",已覆盖6篇技术词条,P1,active
+Clash机场推荐,客户端配置教程,https://jichangno1.blog/clients/,"小火箭机场推荐,机场订阅教程,Clash Verge Rev",已覆盖6篇教程,P1,active
+ChatGPT机场推荐,AI与流媒体条件,https://jichangno1.blog/ai/,"AI机场推荐,Claude机场推荐,Gemini机场推荐",已覆盖6篇AI专题,P1,active
+机场订阅更新失败怎么办,故障分诊与排查,https://jichangno1.blog/fix/,"晚高峰机场连接不稳定怎么办,连接成功打不开网页",已提供分诊器+6篇排障,P1,active

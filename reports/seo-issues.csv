@@ -1,0 +1,6 @@
+id,severity,url,issue,impact,evidence,fix_plan,status
+SEO-01,P1,/sitemap.xml,缺少 lastmod 修改日期,降低 Bing/Google 对页面更新时效的识别效率,dist/sitemap.xml 未输出 <lastmod>,在 config.mts transformItems 为规范 URL 注入真实日期 2026-12-18,fixed
+SEO-02,P1,/,首页缺少排名依据详述与直答型 FAQ,削弱首页在 AI Search 与长尾问答上的可见性,dist/index.html 未包含常见问题段落,在 docs/index.md 增加首页排名依据与 4 题核心 FAQ,fixed
+SEO-03,P1,/brands/* & 文章页,Article/TechArticle Schema 缺少 datePublished/dateModified/author/image；Hub 页缺少 CollectionPage,结构化数据字段不完整,dist/brands/edgenova/index.html JSON-LD 检查结果,升级 docs/.vitepress/config.mts transformHead 输出完整真实 Schema,fixed
+SEO-04,P2,/data/*.json,缺少 A/B/C/D 可信度分级的独立 JSON 数据文件,不利于后续跨系统维护与可追溯审计,仓库根目录尚无 data/ 目录,生成 data/brands.json、plans.json、sources.json、observations.json、changes.json,fixed
+SEO-05,P2,/brands/{11家}/,除边缘节点外其余 11 家档案正文低于 5000 有效中文字符,长尾深度覆盖仍有提升空间,scripts/check-site.mjs 实测 581-1901 字符,列入后续分批深度扩写清单，拒绝机械重复凑字,open

@@ -1,0 +1,23 @@
+{
+  "name": "jichangno1-blog",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "vitepress dev docs --port 4173",
+    "build": "vitepress build docs && node scripts/generate-rss.mjs",
+    "preview": "vitepress preview docs --port 4173",
+    "check": "node scripts/check-site.mjs",
+    "test": "node scripts/test-pinned-order.mjs",
+    "audit": "node scripts/audit-site.mjs",
+    "test:browser": "node scripts/test-browser.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2",
+    "vitepress": "^1.6.3",
+    "vue": "^3.5.13"
+  }
+}

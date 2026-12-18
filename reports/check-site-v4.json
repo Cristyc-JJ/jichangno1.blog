@@ -1,0 +1,610 @@
+﻿[
+  {
+    "file": "404.md",
+    "cjkChars": 91
+  },
+  {
+    "file": "ai/audio-efficiency/index.md",
+    "cjkChars": 107
+  },
+  {
+    "file": "ai/image-video/index.md",
+    "cjkChars": 126
+  },
+  {
+    "file": "ai/chat/index.md",
+    "cjkChars": 131
+  },
+  {
+    "file": "corrections/index.md",
+    "cjkChars": 160
+  },
+  {
+    "file": "terms/index.md",
+    "cjkChars": 160
+  },
+  {
+    "file": "brands/index.md",
+    "cjkChars": 161
+  },
+  {
+    "file": "about/index.md",
+    "cjkChars": 177
+  },
+  {
+    "file": "disclaimer/index.md",
+    "cjkChars": 178
+  },
+  {
+    "file": "privacy/index.md",
+    "cjkChars": 180
+  },
+  {
+    "file": "changes/index.md",
+    "cjkChars": 184
+  },
+  {
+    "file": "fix/index.md",
+    "cjkChars": 202
+  },
+  {
+    "file": "wiki/security/index.md",
+    "cjkChars": 232
+  },
+  {
+    "file": "wiki/clients/index.md",
+    "cjkChars": 235
+  },
+  {
+    "file": "wiki/protocol/index.md",
+    "cjkChars": 263
+  },
+  {
+    "file": "wiki/performance/index.md",
+    "cjkChars": 276
+  },
+  {
+    "file": "fix/github/index.md",
+    "cjkChars": 318
+  },
+  {
+    "file": "wiki/routes/route-stability-impact/index.md",
+    "cjkChars": 323
+  },
+  {
+    "file": "fix/evening/index.md",
+    "cjkChars": 324
+  },
+  {
+    "file": "tools/index.md",
+    "cjkChars": 325
+  },
+  {
+    "file": "clients/stash/index.md",
+    "cjkChars": 327
+  },
+  {
+    "file": "ai/audio-efficiency-guide/index.md",
+    "cjkChars": 329
+  },
+  {
+    "file": "clients/clash/index.md",
+    "cjkChars": 345
+  },
+  {
+    "file": "clients/migrate/index.md",
+    "cjkChars": 349
+  },
+  {
+    "file": "fix/network/index.md",
+    "cjkChars": 356
+  },
+  {
+    "file": "choose/index.md",
+    "cjkChars": 364
+  },
+  {
+    "file": "fix/refresh/index.md",
+    "cjkChars": 364
+  },
+  {
+    "file": "fix/one-device/index.md",
+    "cjkChars": 375
+  },
+  {
+    "file": "wiki/network/index.md",
+    "cjkChars": 379
+  },
+  {
+    "file": "wiki/dns/index.md",
+    "cjkChars": 382
+  },
+  {
+    "file": "wiki/protocols/index.md",
+    "cjkChars": 383
+  },
+  {
+    "file": "clients/shadowrocket/index.md",
+    "cjkChars": 389
+  },
+  {
+    "file": "wiki/routes/route-comparison/index.md",
+    "cjkChars": 390
+  },
+  {
+    "file": "clients/verge-win/index.md",
+    "cjkChars": 391
+  },
+  {
+    "file": "compare/index.md",
+    "cjkChars": 393
+  },
+  {
+    "file": "wiki/routes/relay-routes/index.md",
+    "cjkChars": 395
+  },
+  {
+    "file": "wiki/routes/index.md",
+    "cjkChars": 396
+  },
+  {
+    "file": "ai/api/index.md",
+    "cjkChars": 398
+  },
+  {
+    "file": "wiki/network/ttfb-explained/index.md",
+    "cjkChars": 403
+  },
+  {
+    "file": "ai/task-guide/index.md",
+    "cjkChars": 405
+  },
+  {
+    "file": "ai/coding/index.md",
+    "cjkChars": 407
+  },
+  {
+    "file": "fix/connected/index.md",
+    "cjkChars": 409
+  },
+  {
+    "file": "wiki/latency/index.md",
+    "cjkChars": 413
+  },
+  {
+    "file": "wiki/network/http-versions/index.md",
+    "cjkChars": 413
+  },
+  {
+    "file": "clients/v2rayn/index.md",
+    "cjkChars": 415
+  },
+  {
+    "file": "wiki/location/index.md",
+    "cjkChars": 418
+  },
+  {
+    "file": "ai/chooser/index.md",
+    "cjkChars": 426
+  },
+  {
+    "file": "ai/gemini/index.md",
+    "cjkChars": 426
+  },
+  {
+    "file": "ai/coding-tools/index.md",
+    "cjkChars": 430
+  },
+  {
+    "file": "ai/image-video-guide/index.md",
+    "cjkChars": 431
+  },
+  {
+    "file": "choose/irregular/index.md",
+    "cjkChars": 437
+  },
+  {
+    "file": "method/index.md",
+    "cjkChars": 448
+  },
+  {
+    "file": "choose/stability/index.md",
+    "cjkChars": 458
+  },
+  {
+    "file": "ai/claude/index.md",
+    "cjkChars": 462
+  },
+  {
+    "file": "choose/speed/index.md",
+    "cjkChars": 463
+  },
+  {
+    "file": "wiki/network/quic-protocol/index.md",
+    "cjkChars": 468
+  },
+  {
+    "file": "ai/chatgpt/index.md",
+    "cjkChars": 469
+  },
+  {
+    "file": "wiki/rules/index.md",
+    "cjkChars": 472
+  },
+  {
+    "file": "choose/renewal/index.md",
+    "cjkChars": 481
+  },
+  {
+    "file": "ranking/index.md",
+    "cjkChars": 481
+  },
+  {
+    "file": "wiki/network/rtt-latency-jitter-loss/index.md",
+    "cjkChars": 486
+  },
+  {
+    "file": "wiki/routes/bgp-routing/index.md",
+    "cjkChars": 497
+  },
+  {
+    "file": "ai/tools/ideogram/index.md",
+    "cjkChars": 504
+  },
+  {
+    "file": "ai/tools/aider/index.md",
+    "cjkChars": 506
+  },
+  {
+    "file": "choose/beginner/index.md",
+    "cjkChars": 525
+  },
+  {
+    "file": "ai/tools/windsurf/index.md",
+    "cjkChars": 526
+  },
+  {
+    "file": "choose/same-budget/index.md",
+    "cjkChars": 530
+  },
+  {
+    "file": "ai/tools/roo-code/index.md",
+    "cjkChars": 533
+  },
+  {
+    "file": "ai/tools/genspark/index.md",
+    "cjkChars": 537
+  },
+  {
+    "file": "ai/tools/pika/index.md",
+    "cjkChars": 537
+  },
+  {
+    "file": "year/2027/index.md",
+    "cjkChars": 539
+  },
+  {
+    "file": "ai/tools/opencode/index.md",
+    "cjkChars": 541
+  },
+  {
+    "file": "ai/tools/qwen/index.md",
+    "cjkChars": 541
+  },
+  {
+    "file": "ai/tools/photoroom/index.md",
+    "cjkChars": 545
+  },
+  {
+    "file": "ai/tools/kimi/index.md",
+    "cjkChars": 546
+  },
+  {
+    "file": "ai/tools/grok/index.md",
+    "cjkChars": 547
+  },
+  {
+    "file": "ai/tools/novelai/index.md",
+    "cjkChars": 547
+  },
+  {
+    "file": "wiki/routes/iepl-vs-iplc/index.md",
+    "cjkChars": 550
+  },
+  {
+    "file": "ai/tools/openai-codex/index.md",
+    "cjkChars": 553
+  },
+  {
+    "file": "ai/tools/github-copilot/index.md",
+    "cjkChars": 554
+  },
+  {
+    "file": "ai/tools/perplexity/index.md",
+    "cjkChars": 560
+  },
+  {
+    "file": "brands/huanqiuti/index.md",
+    "cjkChars": 566
+  },
+  {
+    "file": "ai/deepseek-domestic/index.md",
+    "cjkChars": 570
+  },
+  {
+    "file": "ai/tools/suno/index.md",
+    "cjkChars": 573
+  },
+  {
+    "file": "ai/troubleshooting/index.md",
+    "cjkChars": 575
+  },
+  {
+    "file": "ai/tools/dalle/index.md",
+    "cjkChars": 579
+  },
+  {
+    "file": "ai/network/index.md",
+    "cjkChars": 580
+  },
+  {
+    "file": "ai/tools/gemini-cli/index.md",
+    "cjkChars": 581
+  },
+  {
+    "file": "ai/tools/runway/index.md",
+    "cjkChars": 583
+  },
+  {
+    "file": "ai/tools/elevenlabs/index.md",
+    "cjkChars": 588
+  },
+  {
+    "file": "ai/tools/cline/index.md",
+    "cjkChars": 589
+  },
+  {
+    "file": "brands/liulianyun/index.md",
+    "cjkChars": 591
+  },
+  {
+    "file": "ai/tools/notion-ai/index.md",
+    "cjkChars": 600
+  },
+  {
+    "file": "ai/tools/midjourney/index.md",
+    "cjkChars": 604
+  },
+  {
+    "file": "ai/tools/krea/index.md",
+    "cjkChars": 610
+  },
+  {
+    "file": "ai/tools/poe/index.md",
+    "cjkChars": 612
+  },
+  {
+    "file": "clients/index.md",
+    "cjkChars": 613
+  },
+  {
+    "file": "wiki/network/ipv4-vs-ipv6/index.md",
+    "cjkChars": 614
+  },
+  {
+    "file": "brands/dalaoyun/index.md",
+    "cjkChars": 615
+  },
+  {
+    "file": "ai/tools/kling/index.md",
+    "cjkChars": 621
+  },
+  {
+    "file": "ai/index.md",
+    "cjkChars": 627
+  },
+  {
+    "file": "brands/yunjiexian/index.md",
+    "cjkChars": 632
+  },
+  {
+    "file": "ai/overview/index.md",
+    "cjkChars": 635
+  },
+  {
+    "file": "ai/tools/sora/index.md",
+    "cjkChars": 636
+  },
+  {
+    "file": "ai/tools/cursor/index.md",
+    "cjkChars": 639
+  },
+  {
+    "file": "ai/tools/manus/index.md",
+    "cjkChars": 643
+  },
+  {
+    "file": "ai/tools/magnific-ai/index.md",
+    "cjkChars": 644
+  },
+  {
+    "file": "brands/shenxing/index.md",
+    "cjkChars": 645
+  },
+  {
+    "file": "brands/shandianshu/index.md",
+    "cjkChars": 663
+  },
+  {
+    "file": "index.md",
+    "cjkChars": 668
+  },
+  {
+    "file": "wiki/network/tls-handshake/index.md",
+    "cjkChars": 674
+  },
+  {
+    "file": "ai/tools/antigravity/index.md",
+    "cjkChars": 675
+  },
+  {
+    "file": "ai/tools/claude-code/index.md",
+    "cjkChars": 675
+  },
+  {
+    "file": "ai/tools/gemini/index.md",
+    "cjkChars": 689
+  },
+  {
+    "file": "brands/kexinyun/index.md",
+    "cjkChars": 722
+  },
+  {
+    "file": "ai/tools/claude/index.md",
+    "cjkChars": 728
+  },
+  {
+    "file": "ai/tools/chatgpt/index.md",
+    "cjkChars": 734
+  },
+  {
+    "file": "ai/tools/deepseek/index.md",
+    "cjkChars": 744
+  },
+  {
+    "file": "brands/kuaili/index.md",
+    "cjkChars": 822
+  },
+  {
+    "file": "wiki/network/tcp-handshake/index.md",
+    "cjkChars": 866
+  },
+  {
+    "file": "brands/speedworld/index.md",
+    "cjkChars": 883
+  },
+  {
+    "file": "wiki/performance/network-jitter/index.md",
+    "cjkChars": 913
+  },
+  {
+    "file": "guides/price/index.md",
+    "cjkChars": 923
+  },
+  {
+    "file": "year/2026/index.md",
+    "cjkChars": 926
+  },
+  {
+    "file": "guides/traffic/index.md",
+    "cjkChars": 953
+  },
+  {
+    "file": "wiki/performance/dns-pollution-vs-hijack/index.md",
+    "cjkChars": 1013
+  },
+  {
+    "file": "wiki/index.md",
+    "cjkChars": 1020
+  },
+  {
+    "file": "wiki/performance/devtools-bottleneck/index.md",
+    "cjkChars": 1039
+  },
+  {
+    "file": "guides/reset/index.md",
+    "cjkChars": 1044
+  },
+  {
+    "file": "wiki/security/https-certificates/index.md",
+    "cjkChars": 1051
+  },
+  {
+    "file": "wiki/security/public-wifi-safety/index.md",
+    "cjkChars": 1071
+  },
+  {
+    "file": "guides/privacy/index.md",
+    "cjkChars": 1091
+  },
+  {
+    "file": "wiki/security/proxy-privacy-boundaries/index.md",
+    "cjkChars": 1099
+  },
+  {
+    "file": "guides/devices/index.md",
+    "cjkChars": 1112
+  },
+  {
+    "file": "wiki/security/dns-leak/index.md",
+    "cjkChars": 1160
+  },
+  {
+    "file": "brands/guangnianti/index.md",
+    "cjkChars": 1166
+  },
+  {
+    "file": "wiki/clients/mobile-vs-desktop-clients/index.md",
+    "cjkChars": 1209
+  },
+  {
+    "file": "wiki/clients/tun-mode-principles/index.md",
+    "cjkChars": 1246
+  },
+  {
+    "file": "wiki/performance/packet-loss/index.md",
+    "cjkChars": 1276
+  },
+  {
+    "file": "guides/subscription/index.md",
+    "cjkChars": 1321
+  },
+  {
+    "file": "wiki/performance/evening-congestion/index.md",
+    "cjkChars": 1409
+  },
+  {
+    "file": "wiki/protocol/traffic-multiplier/index.md",
+    "cjkChars": 1500
+  },
+  {
+    "file": "wiki/clients/clash-verge-principles/index.md",
+    "cjkChars": 1506
+  },
+  {
+    "file": "wiki/protocol/plan-reset-renewal/index.md",
+    "cjkChars": 1665
+  },
+  {
+    "file": "wiki/protocol/subscription-troubleshooting/index.md",
+    "cjkChars": 1692
+  },
+  {
+    "file": "wiki/protocol/node-parameters/index.md",
+    "cjkChars": 1759
+  },
+  {
+    "file": "brands/jilianyun/index.md",
+    "cjkChars": 1902
+  },
+  {
+    "file": "guides/index.md",
+    "cjkChars": 4999
+  },
+  {
+    "file": "wiki/routes/iplc-principles/index.md",
+    "cjkChars": 5018
+  },
+  {
+    "file": "wiki/protocol/subscription-mechanism/index.md",
+    "cjkChars": 5019
+  },
+  {
+    "file": "wiki/network/dns-resolution/index.md",
+    "cjkChars": 5093
+  },
+  {
+    "file": "brands/edgenova/index.md",
+    "cjkChars": 6807
+  }
+]

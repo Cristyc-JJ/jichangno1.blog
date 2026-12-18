@@ -1,0 +1,8 @@
+file,url,category,cjk_chars,grade,action,notes
+wiki/index.md,/wiki/,hub,382,B,rebuild,重做为8屏专业网络技术知识库首页
+wiki/routes/index.md,/wiki/routes/,02-routes,750,B,keep-and-enhance,保留原URL作为02机场线路技术支柱页并扩充
+wiki/latency/index.md,/wiki/latency/,04-performance,686,B,keep-and-link,保留原URL并纳入04网络性能集群
+wiki/protocols/index.md,/wiki/protocols/,03-protocol,668,B,keep-and-link,保留原URL并纳入03订阅协议集群
+wiki/rules/index.md,/wiki/rules/,05-clients,732,B,keep-and-link,保留原URL并纳入05客户端原理集群
+wiki/dns/index.md,/wiki/dns/,05-clients,650,B,keep-and-link,保留原URL并纳入05客户端DNS与Fake-IP集群
+wiki/location/index.md,/wiki/location/,02-routes,562,B,keep-and-link,保留原URL并纳入02机场线路集群

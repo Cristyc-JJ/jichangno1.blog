@@ -1,0 +1,153 @@
+file,url,title,cjk_chars,internal_link_count
+404.md,/404,"页面未找到 (404)",91,4
+about/index.md,/about/,"关于机场No.1",177,3
+ai/api/index.md,/ai/api/,"网页能登录，为什么 API 仍报错？按权限、计费、配额、网络分支处理",398,6
+ai/audio-efficiency/index.md,/ai/audio-efficiency/,"D. AI 音频与效率工具专区（5 款）｜语音、音乐与协作生态",107,4
+ai/audio-efficiency-guide/index.md,/ai/audio-efficiency-guide/,"AI 音频与效率工具指南：Suno、ElevenLabs、Notion AI、Photoroom 与 Magnific",329,9
+ai/chat/index.md,/ai/chat/,"A. AI 对话与大模型工具专区（11 款）｜网络连接与地区说明",131,8
+ai/chatgpt/index.md,/ai/chatgpt/,"ChatGPT 文件上传失败，如何检查文件、账号限制和服务状态？",469,4
+ai/chooser/index.md,/ai/chooser/,"ChatGPT、Claude、Gemini 用于中文长文校对，如何用匿名样本比较？",426,0
+ai/claude/index.md,/ai/claude/,"Claude 长文档摘要怎样抽查遗漏和引文位置？",462,4
+ai/coding/index.md,/ai/coding/,"B. AI 编程与开发工具专区（11 款）｜IDE、CLI 与代理连接排查",407,5
+ai/coding-tools/index.md,/ai/coding-tools/,"AI 编程工具完整指南：Claude Code、Codex、Cursor、Windsurf 与 Antigravity",430,17
+ai/deepseek-domestic/index.md,/ai/deepseek-domestic/,"DeepSeek 与国产 AI 工具使用指南：直连分流、API 接入与常见误区",570,10
+ai/gemini/index.md,/ai/gemini/,"Gemini 移动端和网页功能不同，先检查账号类型、地区和版本",426,4
+ai/image-video/index.md,/ai/image-video/,"C. AI 图像与视频生成工具专区（9 款）｜带宽、流量与地区边界",126,4
+ai/image-video-guide/index.md,/ai/image-video-guide/,"AI 图像和视频生成工具对比：Midjourney、Sora、Kling、Runway 等",431,14
+ai/index.md,/ai/,"AI 工具图鉴与网络连接指南｜36 款主流 AI 工具档案与网络排查",627,25
+ai/network/index.md,/ai/network/,"AI 工具的网络连接原理：SSE、WebSocket、长连接与文件传输",580,8
+ai/overview/index.md,/ai/overview/,"2026—2027 年主流 AI 工具完整指南：36 款工具功能与使用场景对比",635,27
+ai/task-guide/index.md,/ai/task-guide/,"如何根据实际任务选择 AI 工具：写作、编程、图像、视频与检索",405,23
+ai/tools/aider/index.md,/ai/tools/aider/,"Aider（Aider AI（Paul Gauthier 开源））使用与网络连接指南｜功能、限制与常见问题",506,7
+ai/tools/antigravity/index.md,/ai/tools/antigravity/,"Antigravity（Google DeepMind）使用与网络连接指南｜功能、限制与常见问题",675,8
+ai/tools/chatgpt/index.md,/ai/tools/chatgpt/,"ChatGPT（OpenAI）使用与网络连接指南｜功能、限制与常见问题",734,8
+ai/tools/claude/index.md,/ai/tools/claude/,"Claude（Anthropic）使用与网络连接指南｜功能、限制与常见问题",728,8
+ai/tools/claude-code/index.md,/ai/tools/claude-code/,"Claude Code（Anthropic）使用与网络连接指南｜功能、限制与常见问题",675,8
+ai/tools/cline/index.md,/ai/tools/cline/,"Cline（Cline Bot Inc.（开源社区））使用与网络连接指南｜功能、限制与常见问题",589,6
+ai/tools/cursor/index.md,/ai/tools/cursor/,"Cursor（Anysphere）使用与网络连接指南｜功能、限制与常见问题",639,7
+ai/tools/dalle/index.md,/ai/tools/dalle/,"DALL·E（ChatGPT 图像生成）（OpenAI）使用与网络连接指南｜功能、限制与常见问题",579,7
+ai/tools/deepseek/index.md,/ai/tools/deepseek/,"DeepSeek（DeepSeek（深度求索））使用与网络连接指南｜功能、限制与常见问题",744,7
+ai/tools/elevenlabs/index.md,/ai/tools/elevenlabs/,"ElevenLabs（ElevenLabs）使用与网络连接指南｜功能、限制与常见问题",588,7
+ai/tools/gemini/index.md,/ai/tools/gemini/,"Gemini（Google）使用与网络连接指南｜功能、限制与常见问题",689,8
+ai/tools/gemini-cli/index.md,/ai/tools/gemini-cli/,"Gemini CLI（Google）使用与网络连接指南｜功能、限制与常见问题",581,7
+ai/tools/genspark/index.md,/ai/tools/genspark/,"Genspark（MainFunc（Genspark））使用与网络连接指南｜功能、限制与常见问题",537,6
+ai/tools/github-copilot/index.md,/ai/tools/github-copilot/,"GitHub Copilot（GitHub (Microsoft)）使用与网络连接指南｜功能、限制与常见问题",554,6
+ai/tools/grok/index.md,/ai/tools/grok/,"Grok（xAI）使用与网络连接指南｜功能、限制与常见问题",547,7
+ai/tools/ideogram/index.md,/ai/tools/ideogram/,"Ideogram（Ideogram AI）使用与网络连接指南｜功能、限制与常见问题",504,6
+ai/tools/kimi/index.md,/ai/tools/kimi/,"Kimi（月之暗面（Moonshot AI））使用与网络连接指南｜功能、限制与常见问题",546,6
+ai/tools/kling/index.md,/ai/tools/kling/,"Kling（可灵）（快手（Kuaishou））使用与网络连接指南｜功能、限制与常见问题",621,7
+ai/tools/krea/index.md,/ai/tools/krea/,"Krea（Krea AI）使用与网络连接指南｜功能、限制与常见问题",610,7
+ai/tools/magnific-ai/index.md,/ai/tools/magnific-ai/,"Magnific AI（Magnific AI (Freepik 旗下)）使用与网络连接指南｜功能、限制与常见问题",644,7
+ai/tools/manus/index.md,/ai/tools/manus/,"Manus（Butterfly Effect（Manus AI））使用与网络连接指南｜功能、限制与常见问题",643,7
+ai/tools/midjourney/index.md,/ai/tools/midjourney/,"Midjourney（Midjourney, Inc.）使用与网络连接指南｜功能、限制与常见问题",604,7
+ai/tools/notion-ai/index.md,/ai/tools/notion-ai/,"Notion AI（Notion Labs）使用与网络连接指南｜功能、限制与常见问题",600,7
+ai/tools/novelai/index.md,/ai/tools/novelai/,"NovelAI（Anlatan）使用与网络连接指南｜功能、限制与常见问题",547,6
+ai/tools/openai-codex/index.md,/ai/tools/openai-codex/,"OpenAI Codex（OpenAI）使用与网络连接指南｜功能、限制与常见问题",553,7
+ai/tools/opencode/index.md,/ai/tools/opencode/,"OpenCode（OpenCode（SST 开源团队））使用与网络连接指南｜功能、限制与常见问题",541,7
+ai/tools/perplexity/index.md,/ai/tools/perplexity/,"Perplexity（Perplexity AI）使用与网络连接指南｜功能、限制与常见问题",560,7
+ai/tools/photoroom/index.md,/ai/tools/photoroom/,"Photoroom（Photoroom）使用与网络连接指南｜功能、限制与常见问题",545,6
+ai/tools/pika/index.md,/ai/tools/pika/,"Pika（Pika Labs）使用与网络连接指南｜功能、限制与常见问题",537,6
+ai/tools/poe/index.md,/ai/tools/poe/,"Poe（Quora）使用与网络连接指南｜功能、限制与常见问题",612,7
+ai/tools/qwen/index.md,/ai/tools/qwen/,"Qwen（通义千问）（阿里巴巴（Alibaba Cloud））使用与网络连接指南｜功能、限制与常见问题",541,6
+ai/tools/roo-code/index.md,/ai/tools/roo-code/,"Roo Code（Roo Code（开源社区））使用与网络连接指南｜功能、限制与常见问题",533,7
+ai/tools/runway/index.md,/ai/tools/runway/,"Runway（Runway AI）使用与网络连接指南｜功能、限制与常见问题",583,7
+ai/tools/sora/index.md,/ai/tools/sora/,"Sora（OpenAI）使用与网络连接指南｜功能、限制与常见问题",636,7
+ai/tools/suno/index.md,/ai/tools/suno/,"Suno（Suno, Inc.）使用与网络连接指南｜功能、限制与常见问题",573,7
+ai/tools/windsurf/index.md,/ai/tools/windsurf/,"Windsurf（Codeium / Windsurf）使用与网络连接指南｜功能、限制与常见问题",526,6
+ai/troubleshooting/index.md,/ai/troubleshooting/,"AI 工具连接异常排查：超时、流式响应中断、文件上传失败和 API 错误",575,8
+brands/dalaoyun/index.md,/brands/dalaoyun/,"大佬云怎么样｜多设备在线与出口 IP 上限核验档案",615,1
+brands/edgenova/index.md,/brands/edgenova/,"边缘节点怎么样｜月付刷新与不限时流量包选购档案",6807,23
+brands/guangnianti/index.md,/brands/guangnianti/,"光年梯怎么样｜110GB 入门月付与同价流量边界档案",1166,6
+brands/huanqiuti/index.md,/brands/huanqiuti/,"环球梯怎么样｜常用地区归属与 BGP/IEPL 分档核验档案",566,1
+brands/index.md,/brands/,"品牌档案库｜十二家机场收录索引与核验状态",161,0
+brands/jilianyun/index.md,/brands/jilianyun/,"极连云怎么样｜轻量月付 100GB 与双设备使用核验档案",1902,5
+brands/kexinyun/index.md,/brands/kexinyun/,"可信云怎么样｜60GB 与 150GB 月付及年付核验档案",722,2
+brands/kuaili/index.md,/brands/kuaili/,"快狸怎么样｜多档流量与第三方客户端导入核验档案",822,4
+brands/liulianyun/index.md,/brands/liulianyun/,"榴莲云怎么样｜套餐分档边界与线路升级折算档案",591,1
+brands/shandianshu/index.md,/brands/shandianshu/,"闪电鼠怎么样｜双入口切换机制与优惠周期核验档案",663,1
+brands/shenxing/index.md,/brands/shenxing/,"神行加速怎么样｜年付按月重置日与单独重置费核验档案",645,1
+brands/speedworld/index.md,/brands/speedworld/,"速界怎么样｜150GB 月付与跨周期年付比价档案",883,2
+brands/yunjiexian/index.md,/brands/yunjiexian/,"云界线怎么样｜首购折扣与续费原价拆解档案",632,1
+changes/index.md,/changes/,"资料变更记录与更新日志",184,1
+choose/beginner/index.md,/choose/beginner/,"第一次买机场，先试一个月应该检查什么？",525,3
+choose/index.md,/choose/,"机场怎么选｜三步按月用量、预算与设备筛选",364,6
+choose/irregular/index.md,/choose/irregular/,"每年只用三个月，边缘节点的月付和流量包怎么比较？",437,2
+choose/renewal/index.md,/choose/renewal/,"2026 年底买年付，2027 年换设备或中途停用怎么办？",481,4
+choose/same-budget/index.md,/choose/same-budget/,"极连云和光年梯同价时，10GB 差额什么时候有用？",530,5
+choose/speed/index.md,/choose/speed/,"高速机场推荐怎么看？下载耗时、首包等待与单位换算",463,1
+choose/stability/index.md,/choose/stability/,"稳定机场怎么挑？家庭宽带晚间 20–23 点多日记录方法",458,1
+clients/clash/index.md,/clients/clash/,"Clash 配置与 Mihomo 内核版本如何匹配？区分项目、内核与图形界面",345,0
+clients/index.md,/clients/,"客户端工具与官方下载｜电脑和手机分别装什么（Clash / 小火箭 / v2rayN / v2rayNG）",613,9
+clients/migrate/index.md,/clients/migrate/,"从 Windows 换到 macOS，哪些设置不应直接照搬？",349,0
+clients/shadowrocket/index.md,/clients/shadowrocket/,"iPhone 小火箭导入后只看到空列表，怎么确认订阅类型？",389,2
+clients/stash/index.md,/clients/stash/,"Stash 更新配置前如何保存本地修改与策略选择？",327,0
+clients/v2rayn/index.md,/clients/v2rayn/,"v2rayN 更新订阅后条目变少，怎样查分组与过滤？",415,0
+clients/verge-win/index.md,/clients/verge-win/,"Windows 11 的 Clash Verge Rev 初次导入与规则检查",391,0
+compare/index.md,/compare/,"机场对比｜套餐价格、流量与周期差异并排核对",393,2
+corrections/index.md,/corrections/,"纠错与资料反馈",160,1
+disclaimer/index.md,/disclaimer/,"免责声明",178,0
+fix/connected/index.md,/fix/connected/,"客户端显示连接成功但浏览器打不开，怎样逐层恢复？",409,0
+fix/evening/index.md,/fix/evening/,"白天可用、晚上卡顿，怎样区分 Wi-Fi 拥堵和线路波动？",324,1
+fix/github/index.md,/fix/github/,"GitHub 和 GitLab 同时打不开，其他网站正常，怎么定位共同环节？",318,0
+fix/index.md,/fix/,"故障排查中心｜按症状三分支分诊与单变量定位",202,6
+fix/network/index.md,/fix/network/,"手机热点正常，家里宽带全部超时，怎样只改变一个变量？",356,1
+fix/one-device/index.md,/fix/one-device/,"同一配置手机可用、电脑不可用，如何核查代理冲突与残留设置？",375,0
+fix/refresh/index.md,/fix/refresh/,"订阅更新失败，如何区分过期、异常响应和格式错误？",364,0
+guides/devices/index.md,/guides/devices/,"设备数、在线连接数、登录 IP 数为什么不能混用？",1112,7
+guides/index.md,/guides/,"机场选购科普：从流量、倍率到套餐成本，购买前必须了解的知识",4999,23
+guides/price/index.md,/guides/price/,"年付写着每月几元，结账金额怎么算？首购券与续费分开列",923,7
+guides/privacy/index.md,/guides/privacy/,"发排障截图前，订阅地址、令牌和账单里哪些部分要遮住？",1091,8
+guides/reset/index.md,/guides/reset/,"每 30 天重置和自然月重置，碰到二月有什么区别？",1044,6
+guides/subscription/index.md,/guides/subscription/,"订阅、节点和客户端分别是什么？换手机时哪些信息要保留？",1321,10
+guides/traffic/index.md,/guides/traffic/,"100GB 实际能用多少？拆开双向计费、倍率与重置日期",953,8
+index.md,/,"机场推荐榜｜2026 年 12 家品牌对比与 2027 选购指南 - 机场No.1",668,0
+method/index.md,/method/,"榜单规则与资料口径说明",448,1
+privacy/index.md,/privacy/,"隐私政策",180,1
+ranking/index.md,/ranking/,"机场排行榜｜2026–2027 十二家品牌同口径对比",481,12
+terms/index.md,/terms/,"使用条款",160,0
+tools/index.md,/tools/,"机场流量与成本计算器｜倍率、月均成本与缺口核算",325,1
+wiki/clients/clash-verge-principles/index.md,/wiki/clients/clash-verge-principles/,"Clash Verge Rev 工作原理与配置体系：内核调度、策略组、规则引擎与覆写脚本",1506,9
+wiki/clients/index.md,/wiki/clients/,"05 客户端与配置原理｜Clash Verge Rev、规则模式、TUN 网卡与 Fake-IP",235,8
+wiki/clients/mobile-vs-desktop-clients/index.md,/wiki/clients/mobile-vs-desktop-clients/,"Shadowrocket、Stash、v2rayN 与桌面客户端的使用差异：内核、分流与系统边界",1209,6
+wiki/clients/tun-mode-principles/index.md,/wiki/clients/tun-mode-principles/,"TUN 虚拟网卡工作原理：与系统代理的区别、UWP 应用与终端接管机制",1246,6
+wiki/dns/index.md,/wiki/dns/,"系统 DNS 和客户端 DNS 谁在处理查询？用同一域名说明缓存",382,6
+wiki/index.md,/wiki/,"机场网络知识库｜从网络基础、线路协议到客户端原理的完整技术指南",1020,21
+wiki/latency/index.md,/wiki/latency/,"延迟只有几十毫秒，网页仍然卡在哪里？DNS、握手与首字节",413,7
+wiki/location/index.md,/wiki/location/,"节点名称、出口 IP 地区与网站识别地区为什么不一致？",418,6
+wiki/network/dns-resolution/index.md,/wiki/network/dns-resolution/,"DNS 完整解析过程：从域名输入到网页打开的全过程",5093,16
+wiki/network/http-versions/index.md,/wiki/network/http-versions/,"HTTP/1.1、HTTP/2 与 HTTP/3：网页传输机制对比",413,3
+wiki/network/index.md,/wiki/network/,"01 网络基础知识｜DNS、TCP、TLS、IPv6、HTTP/3 与 QUIC 深度原理",379,10
+wiki/network/ipv4-vs-ipv6/index.md,/wiki/network/ipv4-vs-ipv6/,"IP 地址、IPv4 与 IPv6：网络地址、出口和访问差异",614,6
+wiki/network/quic-protocol/index.md,/wiki/network/quic-protocol/,"QUIC 协议原理：连接建立、迁移与传输优化",468,3
+wiki/network/rtt-latency-jitter-loss/index.md,/wiki/network/rtt-latency-jitter-loss/,"RTT、延迟、抖动与丢包：网络质量指标完整解释",486,5
+wiki/network/tcp-handshake/index.md,/wiki/network/tcp-handshake/,"TCP 三次握手与四次挥手：连接建立、断开及常见故障",866,9
+wiki/network/tls-handshake/index.md,/wiki/network/tls-handshake/,"TLS 握手原理：HTTPS 加密连接是如何建立的",674,6
+wiki/network/ttfb-explained/index.md,/wiki/network/ttfb-explained/,"TTFB 与网页加载：如何区分服务器等待和前端资源加载",403,5
+wiki/performance/devtools-bottleneck/index.md,/wiki/performance/devtools-bottleneck/,"如何通过浏览器开发者工具定位网页卡顿：Network 瀑布流与阶段耗时拆解",1039,9
+wiki/performance/dns-pollution-vs-hijack/index.md,/wiki/performance/dns-pollution-vs-hijack/,"DNS 污染、DNS 劫持与解析失败的区别：原理拆解与准确判断方法",1013,5
+wiki/performance/evening-congestion/index.md,/wiki/performance/evening-congestion/,"晚高峰网络拥堵的常见原因与诊断方法：如何区分宽带拥堵、入口爆满与落地限速",1409,12
+wiki/performance/index.md,/wiki/performance/,"04 网络性能与稳定性｜低延迟卡顿、丢包、抖动、DNS 污染与晚高峰诊断",276,8
+wiki/performance/network-jitter/index.md,/wiki/performance/network-jitter/,"网络抖动是什么：如何影响视频缓冲、在线会议与 AI 实时交互",913,6
+wiki/performance/packet-loss/index.md,/wiki/performance/packet-loss/,"网络丢包的形成原因、检测方式与机场线路判断方法",1276,10
+wiki/protocol/index.md,/wiki/protocol/,"03 机场订阅与代理协议｜订阅机制、节点参数、流量倍率与续费周期",263,8
+wiki/protocol/node-parameters/index.md,/wiki/protocol/node-parameters/,"代理节点完整解析：服务器、端口、协议、TLS 与传输层参数说明",1759,12
+wiki/protocol/plan-reset-renewal/index.md,/wiki/protocol/plan-reset-renewal/,"机场套餐、流量刷新、到期与续费机制详解：避免买错周期与损失余额",1665,7
+wiki/protocol/subscription-mechanism/index.md,/wiki/protocol/subscription-mechanism/,"机场订阅是什么：订阅地址、节点信息和更新机制",5019,23
+wiki/protocol/subscription-troubleshooting/index.md,/wiki/protocol/subscription-troubleshooting/,"订阅更新失败的原因及完整排查方法：从网络阻断、TLS 报错到格式解析错误",1692,10
+wiki/protocol/traffic-multiplier/index.md,/wiki/protocol/traffic-multiplier/,"机场流量倍率是什么意思：计费原理、实际可用流量换算与选购注意事项",1500,9
+wiki/protocols/index.md,/wiki/protocols/,"协议、传输方式和订阅格式怎么区分？附兼容性核对表",383,8
+wiki/routes/bgp-routing/index.md,/wiki/routes/bgp-routing/,"BGP 网络：多线接入、路由选择与网络出口",497,7
+wiki/routes/iepl-vs-iplc/index.md,/wiki/routes/iepl-vs-iplc/,"IEPL 专线原理：与 IPLC 的差异及实际选购注意事项",550,8
+wiki/routes/index.md,/wiki/routes/,"02 机场线路技术｜IPLC、IEPL、BGP、中转与出口 IP 原理专题",396,11
+wiki/routes/iplc-principles/index.md,/wiki/routes/iplc-principles/,"IPLC 专线原理：线路结构、适用场景与常见误解",5018,23
+wiki/routes/relay-routes/index.md,/wiki/routes/relay-routes/,"中转线路：入口、传输与出口的工作方式",395,4
+wiki/routes/route-comparison/index.md,/wiki/routes/route-comparison/,"专线、中转与普通公网：网络路径和使用条件对比",390,5
+wiki/routes/route-stability-impact/index.md,/wiki/routes/route-stability-impact/,"机场线路如何影响延迟、丢包和访问稳定性",323,5
+wiki/rules/index.md,/wiki/rules/,"系统代理、规则模式与 TUN 各自负责哪一步？",472,5
+wiki/security/dns-leak/index.md,/wiki/security/dns-leak/,"DNS 泄漏是什么：形成原因、检测方式与如何正确理解检测结果",1160,6
+wiki/security/https-certificates/index.md,/wiki/security/https-certificates/,"HTTPS 证书、加密连接与常见证书错误排查：为什么机场看不到你的聊天内容",1051,5
+wiki/security/index.md,/wiki/security/,"06 网络安全与隐私｜DNS 泄漏、HTTPS 证书、代理隐私边界与公共 Wi-Fi",232,6
+wiki/security/proxy-privacy-boundaries/index.md,/wiki/security/proxy-privacy-boundaries/,"代理网络中的 IP 地址、DNS 与隐私边界：机场能做到绝对匿名吗？",1099,6
+wiki/security/public-wifi-safety/index.md,/wiki/security/public-wifi-safety/,"公共 Wi-Fi、代理连接与账号安全注意事项：机场、咖啡馆与酒店上网指南",1071,8
+year/2026/index.md,/year/2026/,"2026机场推荐｜2026 年 12 家品牌套餐线索与常规档回顾",926,14
+year/2027/index.md,/year/2027/,"2027机场推荐前瞻｜跨年续费与长期订阅核查清单",539,4

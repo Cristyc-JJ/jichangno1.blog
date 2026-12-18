@@ -1,0 +1,98 @@
+[
+  {
+    "brandId": "edgenova",
+    "probeDate": "2026-12-18",
+    "probeStatus": "reachable-loader",
+    "affiliateUrl": "https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9",
+    "credibilityTier": "A",
+    "note": "公开 HTTP GET 返回 200（前端线路检测页），未公开免登录套餐 API"
+  },
+  {
+    "brandId": "jilianyun",
+    "probeDate": "2026-12-18",
+    "probeStatus": "timeout",
+    "affiliateUrl": "https://vipmjj01.jlyvipaff.com/#/?code=Uc4Y2yl5",
+    "credibilityTier": "A",
+    "note": "公开 HTTP GET 8 秒超时，保留站长指定原样注册链接"
+  },
+  {
+    "brandId": "guangnianti",
+    "probeDate": "2026-12-18",
+    "probeStatus": "reachable-loader",
+    "affiliateUrl": "https://gnt001.gntvipaff.cc/#/?code=MGibKzrz",
+    "credibilityTier": "A",
+    "note": "公开 HTTP GET 返回 200（前端线路检测页），未公开免登录套餐 API"
+  },
+  {
+    "brandId": "speedworld",
+    "probeDate": "2026-12-18",
+    "probeStatus": "timeout",
+    "affiliateUrl": "https://wudaogang.speedworldaff.com/#/register?code=HOJbbjuY",
+    "credibilityTier": "A",
+    "note": "公开 HTTP GET 8 秒超时，保留站长指定原样注册链接"
+  },
+  {
+    "brandId": "kuaili",
+    "probeDate": "2026-12-18",
+    "probeStatus": "reachable-loader",
+    "affiliateUrl": "https://yj2081.kuailiaff.com/#/register?code=531W9eSU",
+    "credibilityTier": "A",
+    "note": "公开 HTTP GET 返回 200（前端线路检测页），未公开免登录套餐 API"
+  },
+  {
+    "brandId": "kexinyun",
+    "probeDate": "2026-12-18",
+    "probeStatus": "reachable-loader",
+    "affiliateUrl": "https://shadow_vps.kosingaff.com/#/register?code=R2ekQaIx",
+    "credibilityTier": "A",
+    "note": "公开 HTTP GET 返回 200（前端线路检测页），未公开免登录套餐 API"
+  },
+  {
+    "brandId": "yunjiexian",
+    "probeDate": "2026-12-18",
+    "probeStatus": "timeout",
+    "affiliateUrl": "https://youxia01.yunjiexianaff.com/#/?code=XSJTV7XT",
+    "credibilityTier": "A",
+    "note": "公开 HTTP GET 8 秒超时，保留站长指定原样注册链接"
+  },
+  {
+    "brandId": "dalaoyun",
+    "probeDate": "2026-12-18",
+    "probeStatus": "timeout",
+    "affiliateUrl": "https://liu01.dalaoyunaff.com/#/?code=LqIwc3Nf",
+    "credibilityTier": "A",
+    "note": "公开 HTTP GET 8 秒超时，保留站长指定原样注册链接"
+  },
+  {
+    "brandId": "huanqiuti",
+    "probeDate": "2026-12-18",
+    "probeStatus": "timeout",
+    "affiliateUrl": "https://123pps01.huanqiutiaff.com/#/?code=1T3PsUTF",
+    "credibilityTier": "A",
+    "note": "公开 HTTP GET 8 秒超时，保留站长指定原样注册链接"
+  },
+  {
+    "brandId": "shandianshu",
+    "probeDate": "2026-12-18",
+    "probeStatus": "reachable-loader",
+    "affiliateUrl": "https://eothvip01.shandianshuaff.com/#/?code=EfJpujr9",
+    "credibilityTier": "A",
+    "note": "公开 HTTP GET 返回 200（前端线路检测页），未公开免登录套餐 API"
+  },
+  {
+    "brandId": "liulianyun",
+    "probeDate": "2026-12-18",
+    "probeStatus": "timeout",
+    "affiliateUrl": "https://853vip01.liulianyunaff.com/#/?code=cFwn3C3v",
+    "credibilityTier": "A",
+    "note": "公开 HTTP GET 8 秒超时，保留站长指定原样注册链接"
+  },
+  {
+    "brandId": "shenxing",
+    "probeDate": "2026-12-18",
+    "probeStatus": "timeout",
+    "affiliateUrl": "https://fugui0077.shenxingaff.com/#/?code=5L345JjO",
+    "credibilityTier": "A",
+    "note": "公开 HTTP GET 8 秒超时，保留站长指定原样注册链接"
+  }
+]

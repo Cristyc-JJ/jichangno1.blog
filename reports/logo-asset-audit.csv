@@ -1,0 +1,49 @@
+﻿assetType,slug,name,localPath,sourceDescription,verifiedDate,format,status
+airport,edgenova,"边缘节点",/brand-logos/edgenova.webp,"核验后本地化保存 WebP 品牌图（EdgeNova），无第三方水印",2026-12-18,image/webp,verified
+airport,jilianyun,"极连云",/brand-logos/jilianyun.webp,"核验后本地化保存 WebP 品牌图（极连云 JILIANYUN），无第三方水印",2026-12-18,image/webp,verified
+airport,guangnianti,"光年梯",/brand-logos/guangnianti.webp,"核验后本地化保存 WebP 品牌图（光年梯机场），无第三方水印",2026-12-18,image/webp,verified
+airport,speedworld,"速界",/brand-logos/speedworld.webp,"核验后本地化保存 WebP 品牌图（速界），无第三方水印",2026-12-18,image/webp,verified
+airport,kuaili,"快狸",/brand-logos/kuaili.webp,"核验后本地化保存 WebP 品牌图（快狸），无第三方水印",2026-12-18,image/webp,verified
+airport,kexinyun,"可信云",/brand-logos/kexinyun.webp,"核验后本地化保存 WebP 品牌图（可信云），无第三方水印",2026-12-18,image/webp,verified
+airport,yunjiexian,"云界线",/brand-logos/yunjiexian.webp,"核验后本地化保存 WebP 品牌图（云界线），无第三方水印",2026-12-18,image/webp,verified
+airport,dalaoyun,"大佬云",/brand-logos/dalaoyun.webp,"核验后本地化保存 WebP 品牌图（大佬云），无第三方水印",2026-12-18,image/webp,verified
+airport,huanqiuti,"环球梯",/brand-logos/huanqiuti.webp,"核验后本地化保存 WebP 品牌图（环球梯），无第三方水印",2026-12-18,image/webp,verified
+airport,shandianshu,"闪电鼠",/brand-logos/shandianshu.webp,"核验后本地化保存 WebP 品牌图（闪电鼠），无第三方水印",2026-12-18,image/webp,verified
+airport,liulianyun,"榴莲云",/brand-logos/liulianyun.webp,"核验后本地化保存 WebP 品牌图（榴莲云），无第三方水印",2026-12-18,image/webp,verified
+airport,shenxing,"神行加速",/brand-logos/shenxing.webp,"核验后本地化保存 WebP 品牌图（神行加速），无第三方水印",2026-12-18,image/webp,verified
+ai_tool,chatgpt,"ChatGPT",/logos/ai/chatgpt.svg,"OpenAI 官方品牌标识（@lobehub/icons-static-svg 本地化）",2026-12-18,image/svg+xml,verified
+ai_tool,claude,"Claude",/logos/ai/claude.svg,"Anthropic Claude 官方品牌标识（@lobehub/icons-static-svg 本地化）",2026-12-18,image/svg+xml,verified
+ai_tool,gemini,"Gemini",/logos/ai/gemini.svg,"Google Gemini 官方品牌标识（@lobehub/icons-static-svg 本地化）",2026-12-18,image/svg+xml,verified
+ai_tool,deepseek,"DeepSeek",/logos/ai/deepseek.svg,"DeepSeek 官方品牌标识（@lobehub/icons-static-svg 本地化）",2026-12-18,image/svg+xml,verified
+ai_tool,grok,"Grok",/logos/ai/grok.svg,"xAI Grok 官方品牌标识（@lobehub/icons-static-svg 本地化）",2026-12-18,image/svg+xml,verified
+ai_tool,qwen,"Qwen（通义千问）",/logos/ai/qwen.svg,"Qwen 官方品牌标识（@lobehub/icons-static-svg 本地化）",2026-12-18,image/svg+xml,verified
+ai_tool,kimi,"Kimi",/logos/ai/kimi.svg,"Kimi 官方品牌标识（@lobehub/icons-static-svg 本地化）",2026-12-18,image/svg+xml,verified
+ai_tool,perplexity,"Perplexity",/logos/ai/perplexity.svg,"Perplexity 官方品牌标识（@lobehub/icons-static-svg 本地化）",2026-12-18,image/svg+xml,verified
+ai_tool,poe,"Poe",/logos/ai/poe.svg,"Poe 官方品牌标识（@lobehub/icons-static-svg 本地化）",2026-12-18,image/svg+xml,verified
+ai_tool,manus,"Manus",/logos/ai/manus.svg,"Manus 官方品牌标识（@lobehub/icons-static-svg 本地化）",2026-12-18,image/svg+xml,verified
+ai_tool,genspark,"Genspark",/logos/ai/genspark.png,"Genspark 官方网站公开品牌图标（genspark.ai 本地化）",2026-12-18,image/png,verified
+ai_tool,claude-code,"Claude Code",/logos/ai/claude-code.svg,"Anthropic Claude Code 官方品牌标识（@lobehub/icons-static-svg 本地化）",2026-12-18,image/svg+xml,verified
+ai_tool,openai-codex,"OpenAI Codex",/logos/ai/openai-codex.svg,"OpenAI Codex 官方品牌标识（@lobehub/icons-static-svg 本地化）",2026-12-18,image/svg+xml,verified
+ai_tool,gemini-cli,"Gemini CLI",/logos/ai/gemini-cli.svg,"Google Gemini 官方品牌标识（@lobehub/icons-static-svg 本地化）",2026-12-18,image/svg+xml,verified
+ai_tool,cursor,"Cursor",/logos/ai/cursor.svg,"Cursor 官方品牌标识（@lobehub/icons-static-svg 本地化）",2026-12-18,image/svg+xml,verified
+ai_tool,windsurf,"Windsurf",/logos/ai/windsurf.svg,"Windsurf 官方品牌标识（@lobehub/icons-static-svg 本地化）",2026-12-18,image/svg+xml,verified
+ai_tool,github-copilot,"GitHub Copilot",/logos/ai/github-copilot.svg,"GitHub Copilot 官方品牌标识（@lobehub/icons-static-svg 本地化）",2026-12-18,image/svg+xml,verified
+ai_tool,antigravity,"Antigravity",/logos/ai/antigravity.svg,"Antigravity 官方标识（@lobehub/icons-static-svg 本地化）",2026-12-18,image/svg+xml,verified
+ai_tool,cline,"Cline",/logos/ai/cline.svg,"Cline 官方品牌标识（@lobehub/icons-static-svg 本地化）",2026-12-18,image/svg+xml,verified
+ai_tool,roo-code,"Roo Code",/logos/ai/roo-code.svg,"Roo Code 官方品牌标识（@lobehub/icons-static-svg 本地化）",2026-12-18,image/svg+xml,verified
+ai_tool,opencode,"OpenCode",/logos/ai/opencode.svg,"OpenCode 官方品牌标识（@lobehub/icons-static-svg 本地化）",2026-12-18,image/svg+xml,verified
+ai_tool,aider,"Aider",/logos/ai/aider.png,"Aider 官方网站公开品牌图标（aider.chat 本地化）",2026-12-18,image/png,verified
+ai_tool,midjourney,"Midjourney",/logos/ai/midjourney.svg,"Midjourney 官方品牌标识（@lobehub/icons-static-svg 本地化）",2026-12-18,image/svg+xml,verified
+ai_tool,dalle,"DALL·E（ChatGPT 图像生成）",/logos/ai/dalle.svg,"OpenAI DALL·E 官方品牌标识（@lobehub/icons-static-svg 本地化）",2026-12-18,image/svg+xml,verified
+ai_tool,sora,"Sora",/logos/ai/sora.svg,"OpenAI Sora 官方品牌标识（@lobehub/icons-static-svg 本地化）",2026-12-18,image/svg+xml,verified
+ai_tool,ideogram,"Ideogram",/logos/ai/ideogram.svg,"Ideogram 官方品牌标识（@lobehub/icons-static-svg 本地化）",2026-12-18,image/svg+xml,verified
+ai_tool,krea,"Krea",/logos/ai/krea.svg,"Krea 官方品牌标识（@lobehub/icons-static-svg 本地化）",2026-12-18,image/svg+xml,verified
+ai_tool,runway,"Runway",/logos/ai/runway.svg,"Runway 官方品牌标识（@lobehub/icons-static-svg 本地化）",2026-12-18,image/svg+xml,verified
+ai_tool,kling,"Kling（可灵）",/logos/ai/kling.svg,"Kling 可灵官方品牌标识（@lobehub/icons-static-svg 本地化）",2026-12-18,image/svg+xml,verified
+ai_tool,pika,"Pika",/logos/ai/pika.svg,"Pika 官方品牌标识（@lobehub/icons-static-svg 本地化）",2026-12-18,image/svg+xml,verified
+ai_tool,novelai,"NovelAI",/logos/ai/novelai.svg,"NovelAI 官方品牌标识（@lobehub/icons-static-svg 本地化）",2026-12-18,image/svg+xml,verified
+ai_tool,suno,"Suno",/logos/ai/suno.svg,"Suno 官方品牌标识（@lobehub/icons-static-svg 本地化）",2026-12-18,image/svg+xml,verified
+ai_tool,elevenlabs,"ElevenLabs",/logos/ai/elevenlabs.svg,"ElevenLabs 官方品牌标识（@lobehub/icons-static-svg 本地化）",2026-12-18,image/svg+xml,verified
+ai_tool,notion-ai,"Notion AI",/logos/ai/notion-ai.svg,"Notion 官方品牌标识（@lobehub/icons-static-svg 本地化）",2026-12-18,image/svg+xml,verified
+ai_tool,photoroom,"Photoroom",/logos/ai/photoroom.ico,"Photoroom 官方网站公开图标（photoroom.com 本地化）",2026-12-18,image/x-icon,verified
+ai_tool,magnific-ai,"Magnific AI",none,"官网资源返回非标准静态图标，暂未收录官方矢量/高清 Logo，使用文字标识替代并在审计清单中标明",2026-12-18,text-seal,missing

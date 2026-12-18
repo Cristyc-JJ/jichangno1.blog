@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2F2FF"/>
+      <stop offset="50%" stop-color="#EEEAFE"/>
+      <stop offset="100%" stop-color="#D0C6FA"/>
+    </linearGradient>
+    <linearGradient id="num" x1="780" y1="90" x2="1050" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A988FF"/>
+      <stop offset="55%" stop-color="#5834E7"/>
+      <stop offset="100%" stop-color="#352090"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <ellipse cx="900" cy="320" rx="280" ry="90" transform="rotate(-18 900 320)" stroke="#FFFFFF" stroke-width="2.5" opacity="0.85"/>
+  <ellipse cx="900" cy="320" rx="330" ry="105" transform="rotate(14 900 320)" stroke="#5834E7" stroke-width="1.5" opacity="0.35"/>
+  <path d="M770 210L905 115H995L995 510H900V255L770 345V210Z" fill="url(#num)"/>
+  <circle cx="645" cy="395" r="14" fill="#E3FA93" stroke="#FFFFFF" stroke-width="4"/>
+  <rect x="84" y="106" width="170" height="36" rx="18" fill="#5834E7"/>
+  <text x="169" y="130" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700">2026 — 2027 选购指南</text>
+  <text x="84" y="255" fill="#19182D" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="88" font-weight="900" letter-spacing="-3">机场推荐<tspan fill="#5834E7">榜</tspan></text>
+  <text x="84" y="330" fill="#4A4964" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="28">12 家机场套餐与使用条件透明对照</text>
+  <text x="84" y="376" fill="#4A4964" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="28">按月用量、付款周期与客户端限制逐项核查</text>
+  <rect x="84" y="460" width="220" height="54" rx="12" fill="#19182D"/>
+  <text x="194" y="495" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-size="22" font-weight="800">机场No.1 · jichangno1.blog</text>
+</svg>

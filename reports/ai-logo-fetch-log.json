@@ -1,0 +1,221 @@
+[
+  {
+    "slug": "chatgpt",
+    "status": "verified",
+    "sourceUrl": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openai.svg",
+    "bytes": 1687
+  },
+  {
+    "slug": "claude",
+    "status": "verified",
+    "sourceUrl": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/claude-color.svg",
+    "bytes": 1696
+  },
+  {
+    "slug": "gemini",
+    "status": "verified",
+    "sourceUrl": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/gemini-color.svg",
+    "bytes": 2836
+  },
+  {
+    "slug": "deepseek",
+    "status": "verified",
+    "sourceUrl": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/deepseek-color.svg",
+    "bytes": 2164
+  },
+  {
+    "slug": "grok",
+    "status": "verified",
+    "sourceUrl": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/grok.svg",
+    "bytes": 756
+  },
+  {
+    "slug": "qwen",
+    "status": "verified",
+    "sourceUrl": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/qwen-color.svg",
+    "bytes": 1016
+  },
+  {
+    "slug": "kimi",
+    "status": "verified",
+    "sourceUrl": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/kimi-color.svg",
+    "bytes": 781
+  },
+  {
+    "slug": "perplexity",
+    "status": "verified",
+    "sourceUrl": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/perplexity-color.svg",
+    "bytes": 603
+  },
+  {
+    "slug": "poe",
+    "status": "verified",
+    "sourceUrl": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/poe-color.svg",
+    "bytes": 2144
+  },
+  {
+    "slug": "manus",
+    "status": "verified",
+    "sourceUrl": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/manus.svg",
+    "bytes": 3224
+  },
+  {
+    "slug": "genspark",
+    "status": "verified",
+    "sourceUrl": "https://www.genspark.ai/favicon.ico",
+    "bytes": 3671,
+    "ext": "png"
+  },
+  {
+    "slug": "claude-code",
+    "status": "verified",
+    "sourceUrl": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/claudecode-color.svg",
+    "bytes": 424
+  },
+  {
+    "slug": "openai-codex",
+    "status": "verified",
+    "sourceUrl": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/openai.svg",
+    "bytes": 1687
+  },
+  {
+    "slug": "gemini-cli",
+    "status": "verified",
+    "sourceUrl": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/gemini-color.svg",
+    "bytes": 2836
+  },
+  {
+    "slug": "cursor",
+    "status": "verified",
+    "sourceUrl": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/cursor.svg",
+    "bytes": 547
+  },
+  {
+    "slug": "windsurf",
+    "status": "verified",
+    "sourceUrl": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/windsurf.svg",
+    "bytes": 820
+  },
+  {
+    "slug": "github-copilot",
+    "status": "verified",
+    "sourceUrl": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/githubcopilot.svg",
+    "bytes": 2019
+  },
+  {
+    "slug": "antigravity",
+    "status": "verified",
+    "sourceUrl": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/antigravity.svg",
+    "bytes": 414
+  },
+  {
+    "slug": "cline",
+    "status": "verified",
+    "sourceUrl": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/cline.svg",
+    "bytes": 750
+  },
+  {
+    "slug": "roo-code",
+    "status": "verified",
+    "sourceUrl": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/roocode.svg",
+    "bytes": 763
+  },
+  {
+    "slug": "opencode",
+    "status": "verified",
+    "sourceUrl": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/opencode.svg",
+    "bytes": 235
+  },
+  {
+    "slug": "aider",
+    "status": "verified",
+    "sourceUrl": "https://aider.chat/assets/icons/apple-touch-icon.png",
+    "bytes": 26544,
+    "ext": "png"
+  },
+  {
+    "slug": "midjourney",
+    "status": "verified",
+    "sourceUrl": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/midjourney.svg",
+    "bytes": 4012
+  },
+  {
+    "slug": "dalle",
+    "status": "verified",
+    "sourceUrl": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/dalle-color.svg",
+    "bytes": 398
+  },
+  {
+    "slug": "sora",
+    "status": "verified",
+    "sourceUrl": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/sora-color.svg",
+    "bytes": 4567
+  },
+  {
+    "slug": "ideogram",
+    "status": "verified",
+    "sourceUrl": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/ideogram.svg",
+    "bytes": 2503
+  },
+  {
+    "slug": "krea",
+    "status": "verified",
+    "sourceUrl": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/krea.svg",
+    "bytes": 1355
+  },
+  {
+    "slug": "runway",
+    "status": "verified",
+    "sourceUrl": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/runway.svg",
+    "bytes": 752
+  },
+  {
+    "slug": "kling",
+    "status": "verified",
+    "sourceUrl": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/kling-color.svg",
+    "bytes": 2245
+  },
+  {
+    "slug": "pika",
+    "status": "verified",
+    "sourceUrl": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/pika.svg",
+    "bytes": 497
+  },
+  {
+    "slug": "novelai",
+    "status": "verified",
+    "sourceUrl": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/novelai.svg",
+    "bytes": 930
+  },
+  {
+    "slug": "suno",
+    "status": "verified",
+    "sourceUrl": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/suno.svg",
+    "bytes": 308
+  },
+  {
+    "slug": "elevenlabs",
+    "status": "verified",
+    "sourceUrl": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/elevenlabs.svg",
+    "bytes": 236
+  },
+  {
+    "slug": "notion-ai",
+    "status": "verified",
+    "sourceUrl": "https://unpkg.com/@lobehub/icons-static-svg@latest/icons/notion.svg",
+    "bytes": 1139
+  },
+  {
+    "slug": "photoroom",
+    "status": "verified",
+    "sourceUrl": "https://www.photoroom.com/favicon.ico",
+    "bytes": 4286,
+    "ext": "ico"
+  },
+  {
+    "slug": "magnific-ai",
+    "status": "missing",
+    "sourceUrl": "",
+    "bytes": 0
+  }
+]
