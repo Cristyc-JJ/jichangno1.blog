@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 
 const HOST = 'jichangno1.blog';
-const KEY = '5cbb87da8f104fa2a3c8f329cd18a2b4';
+const KEY = '4cad92d155d64d4da45d7fc92fae2590';
 const KEY_LOCATION = `https://${HOST}/${KEY}.txt`;
 const SITEMAP_PATH = 'docs/.vitepress/dist/sitemap.xml';
 
