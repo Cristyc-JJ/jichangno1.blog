@@ -1,6 +1,7 @@
 export interface BrandAffiliateLink {
   brandId: string;
   affiliateUrl: string;
+  affiliateUrls?: string[];
   internalPath: string;
   rel: 'sponsored nofollow noopener noreferrer';
   target: '_blank';
@@ -9,7 +10,20 @@ export interface BrandAffiliateLink {
 }
 
 export const BRAND_LINKS: BrandAffiliateLink[] = [
-  { brandId: 'edgenova', affiliateUrl: 'https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9', internalPath: '/brands/edgenova/', rel: 'sponsored nofollow noopener noreferrer', target: '_blank', probeStatus: 'reachable-loader', probeDate: '2026-12-18' },
+  {
+    brandId: 'edgenova',
+    affiliateUrl: 'https://vip01.edgenovaaff.cc/#/register?code=WWiIvxL9',
+    affiliateUrls: [
+      'https://vip02.edgenovaaff.cc/#/register?code=WWiIvxL9',
+      'https://vip03.edgenovaaff.cc/#/register?code=WWiIvxL9',
+      'https://vip01.edgenovaaff.cc/#/register?code=WWiIvxL9'
+    ],
+    internalPath: '/brands/edgenova/',
+    rel: 'sponsored nofollow noopener noreferrer',
+    target: '_blank',
+    probeStatus: 'reachable-loader',
+    probeDate: '2026-12-23'
+  },
   { brandId: 'jilianyun', affiliateUrl: 'https://vipmjj01.jlyvipaff.com/#/?code=Uc4Y2yl5', internalPath: '/brands/jilianyun/', rel: 'sponsored nofollow noopener noreferrer', target: '_blank', probeStatus: 'timeout', probeDate: '2026-12-18' },
   { brandId: 'guangnianti', affiliateUrl: 'https://gnt001.gntvipaff.cc/#/?code=MGibKzrz', internalPath: '/brands/guangnianti/', rel: 'sponsored nofollow noopener noreferrer', target: '_blank', probeStatus: 'reachable-loader', probeDate: '2026-12-18' },
   { brandId: 'speedworld', affiliateUrl: 'https://wudaogang.speedworldaff.com/#/register?code=HOJbbjuY', internalPath: '/brands/speedworld/', rel: 'sponsored nofollow noopener noreferrer', target: '_blank', probeStatus: 'timeout', probeDate: '2026-12-18' },

@@ -23,6 +23,7 @@ export interface Brand {
   logoSource: string;
   logoStatus: 'verified' | 'temporary-seal' | 'missing';
   affiliateUrl: string;
+  affiliateUrls?: string[];
   topicGroup: 'usage-budget' | 'billing-cycle' | 'device-route';
   topicLabel: string;
   tagline: string;
@@ -752,6 +753,7 @@ export const BRANDS: Brand[] = RAW_BRANDS.map((raw) => {
     logoSource: logoMeta?.logoSource || '临时单字章',
     logoStatus: logoMeta?.logoStatus || 'temporary-seal',
     affiliateUrl: linkMeta.affiliateUrl,
+    affiliateUrls: linkMeta.affiliateUrls,
     intro: raw.description,
     plans: brandPlans,
     monthlyPlans: brandPlans.filter((p) => p.payCycle === 'monthly'),

@@ -22,11 +22,16 @@
     "supportedClients": "建议核对 Clash Verge Rev、Shadowrocket、v2rayN、Stash 订阅导出",
     "deviceLimit": "需登录后台核对同时在线设备与出口 IP 上限",
     "refundPolicy": null,
-    "affiliateUrl": "https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9",
+    "affiliateUrl": "https://vip01.edgenovaaff.cc/#/register?code=WWiIvxL9",
+    "affiliateUrls": [
+      "https://vip02.edgenovaaff.cc/#/register?code=WWiIvxL9",
+      "https://vip03.edgenovaaff.cc/#/register?code=WWiIvxL9",
+      "https://vip01.edgenovaaff.cc/#/register?code=WWiIvxL9"
+    ],
     "credibilityTier": "D",
     "dataStatus": "third_party",
     "verifiedAt": "2026-12-18",
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-23"
   },
   {
     "id": "jilianyun",

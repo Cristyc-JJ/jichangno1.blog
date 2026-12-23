@@ -3,7 +3,12 @@
     "brandId": "edgenova",
     "probeDate": "2026-12-18",
     "probeStatus": "reachable-loader",
-    "affiliateUrl": "https://cristyc.edgenovaaff.cc/#/register?code=WWiIvxL9",
+    "affiliateUrl": "https://vip01.edgenovaaff.cc/#/register?code=WWiIvxL9",
+    "affiliateUrls": [
+      "https://vip02.edgenovaaff.cc/#/register?code=WWiIvxL9",
+      "https://vip03.edgenovaaff.cc/#/register?code=WWiIvxL9",
+      "https://vip01.edgenovaaff.cc/#/register?code=WWiIvxL9"
+    ],
     "credibilityTier": "A",
     "note": "公开 HTTP GET 返回 200（前端线路检测页），未公开免登录套餐 API"
   },
